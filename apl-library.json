@@ -1,20 +1,20 @@
 {
-  "name": "python_flint",
-  "package": "python-flint",
-  "version": "1.0.0",
-  "title": "مكتبة python_flint — مكتبة flint للغة APL للغة APL",
-  "description": "مكتبة flint للغة APL. كلمات عربية للغة APL تلف حزمة flint.",
-  "entry": "python_flint_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-flint"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_flint"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_flint"
+ "name": "python_flint",
+ "package": "python-flint",
+ "version": "1.0.0",
+ "title": "مكتبة python_flint للغة APL",
+ "description": "مكتبة flint للغة APL. كلمات عربية للغة APL تلف حزمة flint.",
+ "entry": "python_flint_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-flint"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_flint"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_flint"
 }
